@@ -1,0 +1,23 @@
+# Path to unpacked Vosk model folder
+model_path: "models/en-us"
+oled:
+   enabled: false
+
+# Audio settings
+sample_rate: 16000
+blocksize: 8000         # use 0 to let sounddevice pick; 8000 gives ~0.5s chunks at 16kHz
+device: null            # set an index or string if you need a specific mic
+
+# OLED settings (SSD1306 128x64 over I2C)
+oled:
+  enabled: true
+  i2c_address: 0x3C
+  width: 128
+  height: 64
+
+# Live text display
+wrap_cols: 21           # ~21 characters per line with the default font
+lines_on_screen: 4
+
+# Partial results handling
+show_partial: true

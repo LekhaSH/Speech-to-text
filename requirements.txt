@@ -1,0 +1,6 @@
+vosk==0.3.45
+sounddevice==0.4.6
+numpy==1.26.4
+Pillow==10.3.0
+Adafruit-SSD1306==1.6.2
+RPi.GPIO==0.7.1
